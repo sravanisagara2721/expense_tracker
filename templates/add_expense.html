@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="form-container">
+
+    <div class="form-heading">
+        <span class="form-icon">＋</span>
+        <h2>Add New Expense</h2>
+        <p>Enter the details of your transaction below.</p>
+    </div>
+
+    <form method="POST" class="expense-form">
+
+        <label>Expense Title</label>
+
+        <input
+            type="text"
+            name="title"
+            placeholder="e.g. Grocery shopping"
+            required
+        >
+
+        <label>Expense Category</label>
+
+        <select name="category" required>
+
+            {% for category in categories %}
+
+            <option value="{{ category }}">
+                {{ category }}
+            </option>
+
+            {% endfor %}
+
+        </select>
+
+        <label>Amount (₹)</label>
+
+        <input
+            type="number"
+            name="amount"
+            placeholder="Enter amount"
+            step="0.01"
+            min="0.01"
+            required
+        >
+
+        <label>Expense Date</label>
+
+        <input
+            type="date"
+            name="expense_date"
+            value="{{ today }}"
+            required
+        >
+
+        <div class="form-actions">
+
+            <button type="submit" class="save-button">
+                Save Expense
+            </button>
+
+            <a href="{{ url_for('index') }}"
+               class="cancel-button">
+                Cancel
+            </a>
+
+        </div>
+
+    </form>
+
+</section>
+
+{% endblock %}
