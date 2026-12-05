@@ -128,3 +128,5 @@ The application uses SQLite with the following fields:
 - Working with SQL aggregate functions.
 - Handling form submissions and user input validation.
 - Understanding backend business logic and dynamic web pages.
+
+## Screenshots
