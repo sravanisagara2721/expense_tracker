@@ -129,4 +129,3 @@ The application uses SQLite with the following fields:
 - Handling form submissions and user input validation.
 - Understanding backend business logic and dynamic web pages.
 
-## Screenshots
